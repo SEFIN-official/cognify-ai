@@ -1,0 +1,273 @@
+@import "tailwindcss";
+
+/* Class-based dark mode: add .dark to <html> to activate dark: variants */
+@custom-variant dark (&:where(.dark, .dark *));
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Performance optimizations for smooth scrolling */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* GPU acceleration for animated elements */
+.will-change-transform {
+  will-change: transform, opacity;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+/* Smooth pulse animation - GPU optimized */
+@keyframes smooth-pulse {
+
+  0%,
+  100% {
+    opacity: 0.8;
+  }
+
+  50% {
+    opacity: 0.4;
+  }
+}
+
+.animate-smooth-pulse {
+  animation: smooth-pulse 4s ease-in-out infinite;
+}
+
+html,
+body,
+#root {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  min-height: 100vh !important;
+  background-color: var(--bg-page);
+}
+
+/* Anthropic-inspired theme: warm off-white, dark text, dark CTAs */
+:root {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light;
+  color: #1f1f1f;
+  background-color: #f5f2ec;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --bg-page: #f5f2ec;
+  --bg-card: #ffffff;
+  --bg-dark: #1a1a1a;
+  --text-primary: #1f1f1f;
+  --text-secondary: #666666;
+  --border-light: #e5e2dd;
+}
+
+/* Dark mode variables */
+.dark {
+  color-scheme: dark;
+  color: #e5e5e5;
+  background-color: #0f172a;
+  --bg-page: #0f172a;
+  --bg-card: #1e293b;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --border-light: #334155;
+}
+
+a {
+  font-weight: 500;
+  color: #1a1a1a;
+  text-decoration: inherit;
+}
+
+a:hover {
+  color: #333;
+  text-decoration: underline;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f5f2ec;
+}
+
+html.dark body {
+  background-color: #0f172a;
+}
+
+/* button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+} */
+
+
+/* ✅ General container */
+.prose {
+  font-family: "Inter", sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* ✅ Headings */
+.prose h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 0.5rem;
+}
+
+.prose h2 {
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: #444;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.prose h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #555;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.prose h4 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #666;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.prose h5 {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #777;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+/* ✅ Paragraphs */
+.prose p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 1rem;
+}
+
+/* ✅ Lists */
+.prose ul {
+  list-style-type: disc;
+  margin-left: 2rem;
+}
+
+.prose ol {
+  list-style-type: decimal;
+  margin-left: 2rem;
+}
+
+.prose li {
+  margin-bottom: 0.5rem;
+}
+
+/* ✅ Tables */
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  font-size: 1rem;
+}
+
+.prose th,
+.prose td {
+  border: 1px solid #ccc;
+  padding: 0.75rem;
+  text-align: left;
+}
+
+.prose th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+}
+
+/* ✅ Blockquotes */
+.prose blockquote {
+  font-style: italic;
+  color: #666;
+  padding-left: 1rem;
+  border-left: 4px solid #888;
+  margin: 1rem 0;
+}
+
+/* ✅ Code Blocks */
+.prose pre {
+  background: #282c34;
+  color: #ffffff;
+  padding: 1rem;
+  border-radius: 8px;
+  font-family: "Courier New", monospace;
+  overflow-x: auto;
+}
+
+.prose code {
+  background: #f4f4f4;
+  color: #c7254e;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-family: "Courier New", monospace;
+}
+
+/* ✅ Horizontal Rule */
+.prose hr {
+  border: none;
+  border-top: 2px solid #ddd;
+  margin: 2rem 0;
+}
+
+/* ✅ Links */
+.prose a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.prose a:hover {
+  text-decoration: underline;
+}
+
+/* ✅ Images */
+.prose img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+/* ✅ Emoji Styling */
+.prose li::before {
+  font-size: 1.2rem;
+  margin-right: 0.5rem;
+}

@@ -1,0 +1,83 @@
+/* Modern dark theme heatmap styles */
+
+.react-calendar-heatmap text {
+  font-size: 10px;
+  fill: #64748b;
+}
+
+.react-calendar-heatmap .react-calendar-heatmap-small-text {
+  font-size: 5px;
+}
+
+.react-calendar-heatmap rect {
+  rx: 2;
+  ry: 2;
+}
+
+.react-calendar-heatmap rect:hover {
+  stroke: #818cf8;
+  stroke-width: 2px;
+}
+
+/* Modern dark color scale - empty state */
+.react-calendar-heatmap .color-empty,
+.color-empty {
+  fill: #1e293b;
+  background-color: #1e293b;
+}
+
+/* Purple/Indigo gradient scale */
+.react-calendar-heatmap .color-scale-1,
+.color-scale-1 {
+  fill: #4338ca;
+  background-color: #4338ca;
+}
+
+.react-calendar-heatmap .color-scale-2,
+.color-scale-2 {
+  fill: #6366f1;
+  background-color: #6366f1;
+}
+
+.react-calendar-heatmap .color-scale-3,
+.color-scale-3 {
+  fill: #818cf8;
+  background-color: #818cf8;
+}
+
+.react-calendar-heatmap .color-scale-4,
+.color-scale-4 {
+  fill: #a78bfa;
+  background-color: #a78bfa;
+}
+
+.react-calendar-heatmap .color-scale-5,
+.color-scale-5 {
+  fill: #c4b5fd;
+  background-color: #c4b5fd;
+}
+
+/* Legacy GitHub colors - kept for backwards compatibility */
+.react-calendar-heatmap .color-github-0 {
+  fill: #1e293b;
+}
+
+.react-calendar-heatmap .color-github-1 {
+  fill: #4338ca;
+}
+
+.react-calendar-heatmap .color-github-2 {
+  fill: #6366f1;
+}
+
+.react-calendar-heatmap .color-github-3 {
+  fill: #818cf8;
+}
+
+.react-calendar-heatmap .color-github-4 {
+  fill: #a78bfa;
+}
+
+.react-calendar-heatmap .color-github-5 {
+  fill: #c4b5fd;
+}
